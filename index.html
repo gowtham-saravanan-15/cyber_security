@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TN Police NCRP Processing</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="logo-row">
+        <img src="{{ url_for('static', filename='tn_police.png') }}"
+             alt="TN Police Logo">
+
+        <img src="{{ url_for('static', filename='tn_police2.jpg') }}"
+             alt="TN Police Emblem">
+    </div>
+
+    <h1>TAMIL NADU POLICE</h1>
+    <h2>NATIONAL CYBER CRIME REPORTING PORTAL</h2>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for msg in messages %}
+          <div class="message">{{ msg }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" enctype="multipart/form-data">
+        <label>Select NCRP PDF Files</label><br><br>
+
+        <input type="file" name="files" multiple accept=".pdf" required>
+        <br><br>
+
+        <button type="submit">Process Complaints</button>
+    </form>
+
+</div>
+
+</body>
+</html>

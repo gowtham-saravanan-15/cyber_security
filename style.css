@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* HEADER STRIP */
+.header {
+    text-align: center;
+    padding: 20px 10px;
+    background: linear-gradient(
+        to bottom,
+        #c62828 0%,     /* RED */
+        #ffffff 50%,   /* WHITE */
+        #1565c0 100%   /* BLUE */
+    );
+    border-bottom: 4px solid #0d47a1;
+}
+
+.logo-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 10px;
+}
+
+.logo-row img {
+    height: 90px;
+}
+
+.header h1 {
+    margin: 5px 0;
+    color: #0d47a1;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="file"] {
+    width: 100%;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 16px;
+    background: #0d47a1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #08306b;
+}
+
+.message {
+    margin-bottom: 15px;
+    color: green;
+    font-weight: bold;
+}
